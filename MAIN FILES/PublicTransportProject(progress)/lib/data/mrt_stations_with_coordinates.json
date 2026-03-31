@@ -1,0 +1,1280 @@
+[
+  {
+    "name": "Jurong East",
+    "line": "North-South Line",
+    "latitude": 1.3331,
+    "longitude": 103.7426
+  },
+  {
+    "name": "Bukit Batok",
+    "line": "North-South Line",
+    "latitude": 1.3496,
+    "longitude": 103.7498
+  },
+  {
+    "name": "Bukit Gombak",
+    "line": "North-South Line",
+    "latitude": 1.3581,
+    "longitude": 103.7517
+  },
+  {
+    "name": "Choa Chu Kang",
+    "line": "North-South Line",
+    "latitude": 1.3853,
+    "longitude": 103.7446
+  },
+  {
+    "name": "Yew Tee",
+    "line": "North-South Line",
+    "latitude": 1.3975,
+    "longitude": 103.7471
+  },
+  {
+    "name": "Kranji",
+    "line": "North-South Line",
+    "latitude": 1.4251,
+    "longitude": 103.7628
+  },
+  {
+    "name": "Marsiling",
+    "line": "North-South Line",
+    "latitude": 1.4322,
+    "longitude": 103.7742
+  },
+  {
+    "name": "Woodlands",
+    "line": "North-South Line",
+    "latitude": 1.436,
+    "longitude": 103.7865
+  },
+  {
+    "name": "Admiralty",
+    "line": "North-South Line",
+    "latitude": 1.4401,
+    "longitude": 103.8002
+  },
+  {
+    "name": "Sembawang",
+    "line": "North-South Line",
+    "latitude": 1.4491,
+    "longitude": 103.8191
+  },
+  {
+    "name": "Canberra",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Yishun",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Khatib",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Yio Chu Kang",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Ang Mo Kio",
+    "line": "North-South Line",
+    "latitude": 1.3691,
+    "longitude": 103.8454
+  },
+  {
+    "name": "Bishan",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Braddell",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Toa Payoh",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Novena",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Newton",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Orchard",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Somerset",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "City Hall",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Raffles Place",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Marina Bay",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Marina South Pier",
+    "line": "North-South Line",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  {
+    "name": "Pasir Ris",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tampines",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Simei",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tanah Merah",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Bedok",
+    "line": "East-West Line",
+    "latitude": 1.3244,
+    "longitude": 103.9301
+  },
+  {
+    "name": "Kembangan",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Eunos",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Paya Lebar",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Aljunied",
+    "line": "East-West Line",
+    "latitude": 1.3167,
+    "longitude": 103.8828
+  },
+  {
+    "name": "Kallang",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Lavender",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Bugis",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "City Hall",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Raffles Place",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tanjong Pagar",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Outram Park",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tiong Bahru",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Redhill",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Queenstown",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Commonwealth",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Buona Vista",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Dover",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Clementi",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Jurong East",
+    "line": "East-West Line",
+    "latitude": 1.3331,
+    "longitude": 103.7426
+  },
+  {
+    "name": "Chinese Garden",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Lakeside",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Boon Lay",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Pioneer",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Joo Koon",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Gul Circle",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tuas Crescent",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tuas West Road",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Tuas Link",
+    "line": "East-West Line",
+    "latitude": 1.3139,
+    "longitude": 103.8159
+  },
+  {
+    "name": "Expo",
+    "line": "Changi Airport Branch Line",
+    "latitude": 1.3592,
+    "longitude": 103.9894
+  },
+  {
+    "name": "Changi Airport",
+    "line": "Changi Airport Branch Line",
+    "latitude": 1.3592,
+    "longitude": 103.9894
+  },
+  {
+    "name": "HarbourFront",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Outram Park",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Chinatown",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Clarke Quay",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Little India",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Farrer Park",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Boon Keng",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Potong Pasir",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Woodleigh",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Serangoon",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Kovan",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Hougang",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Buangkok",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Sengkang",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Punggol",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Punggol Coast",
+    "line": "North East Line",
+    "latitude": 1.3496,
+    "longitude": 103.8727
+  },
+  {
+    "name": "Dhoby Ghaut",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Bras Basah",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Esplanade",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Promenade",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Nicoll Highway",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Stadium",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Mountbatten",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Dakota",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Paya Lebar",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "MacPherson",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Tai Seng",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Bartley",
+    "line": "Circle Line",
+    "latitude": 1.3426,
+    "longitude": 103.8801
+  },
+  {
+    "name": "Serangoon",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Lorong Chuan",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Bishan",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Marymount",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Caldecott",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Botanic Gardens",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Farrer Road",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Holland Village",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Buona Vista",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "one-north",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Kent Ridge",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Haw Par Villa",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Pasir Panjang",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Labrador Park",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Telok Blangah",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "HarbourFront",
+    "line": "Circle Line",
+    "latitude": 1.3206,
+    "longitude": 103.8439
+  },
+  {
+    "name": "Bayfront",
+    "line": "Circle Line Extension",
+    "latitude": 1.2821,
+    "longitude": 103.8603
+  },
+  {
+    "name": "Marina Bay",
+    "line": "Circle Line Extension",
+    "latitude": 1.2821,
+    "longitude": 103.8603
+  },
+  {
+    "name": "Bukit Panjang",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Cashew",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Hillview",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Hume",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Beauty World",
+    "line": "Downtown Line",
+    "latitude": 1.3401,
+    "longitude": 103.7766
+  },
+  {
+    "name": "King Albert Park",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Sixth Avenue",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Tan Kah Kee",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Botanic Gardens",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Stevens",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Newton",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Little India",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Rochor",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bugis",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Promenade",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bayfront",
+    "line": "Downtown Line",
+    "latitude": 1.2821,
+    "longitude": 103.8603
+  },
+  {
+    "name": "Downtown",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Telok Ayer",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Chinatown",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Fort Canning",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bencoolen",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Jalan Besar",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bendemeer",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Geylang Bahru",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Mattar",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "MacPherson",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Ubi",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Kaki Bukit",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bedok North",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Bedok Reservoir",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Tampines West",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Tampines",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Tampines East",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Upper Changi",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Expo",
+    "line": "Downtown Line",
+    "latitude": 1.3352,
+    "longitude": 103.8663
+  },
+  {
+    "name": "Choa Chu Kang",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3853,
+    "longitude": 103.7446
+  },
+  {
+    "name": "South View",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Keat Hong",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Teck Whye",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Phoenix",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Bukit Panjang",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Petir",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Pending",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Bangkit",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7715
+  },
+  {
+    "name": "Fajar",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Segar",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Jelapang",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Senja",
+    "line": "Bukit Panjang LRT",
+    "latitude": 1.3781,
+    "longitude": 103.7649
+  },
+  {
+    "name": "Sengkang",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Compassvale",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Rumbia",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Bakau",
+    "line": "Sengkang LRT",
+    "latitude": 1.3925,
+    "longitude": 103.9027
+  },
+  {
+    "name": "Kangkar",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Ranggung",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Cheng Lim",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Farmway",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Kupang",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Thanggam",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Fernvale",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Layar",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Tongkang",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Renjong",
+    "line": "Sengkang LRT",
+    "latitude": 1.3911,
+    "longitude": 103.8956
+  },
+  {
+    "name": "Punggol",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Cove",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Meridian",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Coral Edge",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Riviera",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Kadaloor",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Oasis",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Damai",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Sam Kee",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Teck Lee",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Punggol Point",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Samudera",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Nibong",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Sumang",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Soo Teck",
+    "line": "Punggol LRT",
+    "latitude": 1.4065,
+    "longitude": 103.9022
+  },
+  {
+    "name": "Woodlands North",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Woodlands",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.436,
+    "longitude": 103.7865
+  },
+  {
+    "name": "Woodlands South",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Springleaf",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Lentor",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Mayflower",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Bright Hill",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Upper Thomson",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Caldecott",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Stevens",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Napier",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Orchard Boulevard",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Orchard",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Great World",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Havelock",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Outram Park",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Maxwell",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Shenton Way",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Marina Bay",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Gardens by the Bay",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Tanjong Rhu",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Katong Park",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Tanjong Katong",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Marine Parade",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Marine Terrace",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Siglap",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3101,
+    "longitude": 103.8282
+  },
+  {
+    "name": "Bayshore",
+    "line": "Thomson-East Coast Line",
+    "latitude": 1.3019,
+    "longitude": 103.9244
+  }
+]

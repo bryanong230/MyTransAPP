@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Jurong East",
+    "line": "North-South Line",
+    "latitude": 1.3331,
+    "longitude": 103.7426
+  },
+  {
+    "name": "Bukit Batok",
+    "line": "North-South Line",
+    "latitude": 1.3496,
+    "longitude": 103.7498
+  }
+  // ... rest of the stations data as provided
+]
